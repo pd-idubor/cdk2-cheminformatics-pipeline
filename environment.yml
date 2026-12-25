@@ -1,28 +1,21 @@
 name: cdk2-env
 channels:
-  - defaults
   - conda-forge
 dependencies:
-  - python=3.10
-
-  - pandas
+  - python=3.11
   - numpy
+  - pandas
   - scipy
-  - matplotlib
-  - seaborn
   - scikit-learn
   - xgboost
+  - joblib
+  - matplotlib
+  - seaborn
+  - tabulate
+  - rdkit
   - jupyterlab
   - ipykernel
-
-  - rdkit
-  - datamol
-  - vina
-  - meeko
-  - openbabel
   - pip
   - pip:
       - chembl-webresource-client
-      - bioservices
-      - pdb2pqr
-      - prolif
+
